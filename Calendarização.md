@@ -2,7 +2,7 @@
 
 ## Datas importantes
 
-* Definição dos grupos até dia 6 de Março
+* Definição dos grupos até dia 25 de Setembro
 * Entrega da etapa 0 até dia 14 de Março
 * Entrega da etapa 1 até dia 11 de Abril
 * Entrega da etapa 2 até dia 02 de Maio
@@ -11,35 +11,35 @@
 
 ## Semanas
 
-* S01 - 02/Mar a 07/Mar
+* S01 - 21/Set a 24/Set
  * apresentação da unidade curricular e ambiente de trabalho
-* S02 - 09/Mar a 14/Mar
+* S02 - 28/Set a 1/Out
  * etapa 0
-* S03 - 16/Mar a 21/Mar
+* S03 - 5/Out a 8/Out
  * etapa 1
-* S04 - 23/Mar a 28/Mar
+* S04 - 12/Out a 15/Out
  * etapa 1
-* S05 - 06/Abr a 11/Abr
+* S05 - 19/Out a 22/Out
  * etapa 1
-* S06 - 13/Abr a 18/Abr
+* S06 - 26/Out a 29/Out
  * etapa 2
-* S07 - 20/Abr a 25/Abr
+* S07 - 2/Nov a 5/Nov
  * etapa 2
-* S08 - 27/Abr a 01/Mai
+* S08 - 9/Nov a 12/Nov
  * etapa 2
-* S09 - 04/Mai a 09/Mai
+* S09 - 16/Nov a 19/Nov
  * apresentação da fase 2, realizada pelos grupos
  * apresentação de temas adicionais (protocolo HTTP, exemplos de código)
-* S10 - 11/Mai a 16/Mai
+* S10 - 23/Nov a 26/Nov
  * avaliações
  * etapa 3
-* S11 - 18/Mai a 23/Mai
+* S11 - 30/Nov a 3/Dez
  * etapa 3
-* S12 - 25/Mai a 30/Mai
+* S12 - 7/Dez a 10/Dez
  * etapa 3
-* S13 - 1/Jun a 6/Jun
+* S13 - 14/Dez a 17/Dez
  * etapa 4
-* S14 - 8/Jun a 13/Jun
+* S14 - 4/Jan a 7/Jan
  * etapa 4
-* S15 - 15/Jun a 20/Jun
+* S15 - 11/Jan a 14/Jan
  * etapa 4 
