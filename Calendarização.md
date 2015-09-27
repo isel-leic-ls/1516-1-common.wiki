@@ -3,11 +3,11 @@
 ## Datas importantes
 
 * Definição dos grupos até dia 25 de Setembro
-* Entrega da etapa 0 até dia 14 de Março
-* Entrega da etapa 1 até dia 11 de Abril
-* Entrega da etapa 2 até dia 02 de Maio
-* Entrega da etapa 3 até dia 30 de Maio
-* Entrega da versão final até 20 de Junho
+* Entrega da etapa 0 até dia 3 de Outubro
+* Entrega da etapa 1 até dia 24 de Outubro
+* Entrega da etapa 2 até dia 14 de Novembro
+* Entrega da etapa 3 até dia 12 de Dezembro
+* Entrega da versão final até 16 de Janeiro
 
 ## Semanas
 
