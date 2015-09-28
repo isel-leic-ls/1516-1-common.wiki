@@ -2,16 +2,13 @@
 
 ## Tasks to be performed once per group, using the computer of one of the group members
 
-1. Check that the local repo was created successfully
-1. Clone the common repo, at <https://github.com/isel-leic-ls/1415-2-common>, to a folder (which will be your local repo)
+1. Clone the group repo, located at <https://github.com/isel-leic-ls/1516-1-LI41N-Gxx>, to a local folder folder (which will be your local repo)
   * `git clone ...`
-1. The previous execution will set the common repo as `origin`. 
-  1. Change the name of that remote repo connection to `common`
-     * `git remote rename origin common`
-  1. Set you repo as origin
-     * `git remote add origin https://github.com/isel-leic-ls/1415-2-LI41N-G...`
-1. Get the state of the group repo
-  * `git pull origin master`
+1. The previous execution will set the group repo as `origin`. 
+  1. Set the common repo as `common`
+     * `git remote add common https://github.com/isel-leic-ls/1516-1-common`
+1. Get the state of the common repo
+  * `git pull common master`
 1. Solve any conflict
 1. *Commit* any changes, if necessary
 1. Publish the state of the local repository to the group repository
@@ -29,6 +26,7 @@
 1. Add more tests if necessary
 1. Check, using the Gradle build script at the command line, that all the tests are executed with success
 1. Publish all the changes (if any) to the local and group repository
+
 
 ## Database configuration and connectivity test
 
