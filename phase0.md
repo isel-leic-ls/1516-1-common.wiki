@@ -1,8 +1,8 @@
 # Phase 0
 
-## Tasks to be performed once per group, using the computer of one of the group members
+## Create local repositories and fetch information from the common repository
 
-1. Clone the group repo, located at <https://github.com/isel-leic-ls/1516-1-LI41N-Gxx>, to a local folder folder (which will be your local repo)
+1. Clone the group repo, located at <https://github.com/isel-leic-ls/1516-1-LI41N-Gxx>, to a local folder (which will be your local repo)
   * `git clone ...`
 1. The previous execution will set the group repo as `origin`. 
   1. Set the common repo as `common`
@@ -13,8 +13,9 @@
 1. *Commit* any changes, if necessary
 1. Publish the state of the local repository to the group repository
   * `git push origin master`
+  * Performed once per group
 
-## Tasks to be performed by all members of the group
+## Correct errors and add tests
 
 1. Create the local repository from the group repository
   * (the student that made the previous may skip this step!)
@@ -34,13 +35,8 @@
 1. Make a set of tests to check that your system can read (i.e. `SELECT`), update (i.e. `INSERT` and `UPDATE`) and delete (i.e. `DELETE`) over the previous table, using the JDBC interface.
   * Assign different tests to each member of the group
 1. Publish the changes to the group repo
-1. Create a *tag* with the identifier 0.0.0
+1. Create a *tag* with the identifier 0.0.0 and publish it to the group repo
   * `git tag -a 0.0.0 -m "Version 0.0.0"` 
-1. Publish the *tag* to the group repo
   * `git push origin 0.0.0`
+  * Performed only once per group
   
----
-
-The following schema shows the repositories and the main tasks of this phase.
-
-![Esquema](etapa0-repositories.png)
