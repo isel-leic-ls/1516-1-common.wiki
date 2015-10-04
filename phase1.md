@@ -5,7 +5,7 @@ Its development is divided into 4 phases, with incremental requirements publishe
 
 ## Domain
 
-* A _board_ represents a project or similar activity, and is composed by a set of task. 
+* A _board_ represents a project or similar activity, and is composed by a set of tasks. 
 Each board has an unique name and a description.
 The name comes from the analogy with a physical board, containing pinned cards describing tasks. 
 
@@ -16,7 +16,7 @@ A list has a name, which must be unique in the board.
 
 * Each list contains a sequence of cards. A _card_ represents a task and is always associated to the same board.
 A card must always be inside a list, except if it is archived.
-A card can be move between lists of the same board.
+A card can be moved between lists of the same board.
 Each card is characterized at least by: a name, a description, the creation date and the task's conclusion date.
 
 ## Management application
@@ -32,8 +32,8 @@ Each command is defined using the following generic structure
 
 where
 
-* the `method` defines the type of action to perform (e.g. `GET` or `POST`). It isn't related with the Java method concept.
-* the `path` defines the resource on which the command is executed.
+* the `method` defines the type of action to perform (e.g. `GET` or `POST`).
+* the `path` defines the resource on which the command is executed (e.g. `cards` or `cards/123`).
 * the `parameters` is a sequence of `name=value` pairs, separated by `&` (e.g. `name=LS&description=software+laboratory`).
 
 ## Phase 1 requirements
