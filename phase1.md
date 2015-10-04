@@ -42,8 +42,9 @@ For phase 1, the management application must support the following commands.
 
 * `POST /boards` - creates a new board, given the following parameters
     * `name` - unique name for the board.
-    * `description` - board description.
-This command returns the board unique identifier.
+    * `description` - board description.  
+
+  This command returns the board unique identifier.
 
 * `GET /boards` - returns a list with all available boards.
 
@@ -52,7 +53,8 @@ This command returns the board unique identifier.
 * `POST /boards/{bid}/lists` - creates a new list on the `bid` board, given the following parameters
     * `name` - list name.
     * `index` (optional) - relative position of the list in the board. If absent, the list is added to the end.
-This command returns the list unique identifier.
+
+  This command returns the list unique identifier.
 
 * `GET /boards/{bid}/lists` - returns the lists present in the `bid` board.
 
@@ -63,7 +65,8 @@ This command returns the list unique identifier.
     * `description` - the task description.
     * `index` (optional) - relative position of the card on the list. If absent, the card is added to the end
     * `dueDate` (opcional) - the task's conclusion date.
-This command returns the card unique identifier.
+
+  This command returns the card unique identifier.
 
 * `GET /boards/{bid}/cards` - returns the set of all cards in the `bid` board.
 
@@ -71,10 +74,10 @@ This command returns the card unique identifier.
 
 * `GET /boards/{bid}/cards/{cid}` - returns the detailed information for the `cid` card, present in the `bid` board.
 
-* `PATCH /boards/{bid}/cards/{cid}` - changes the `cid` card information, given the following parameters
+* `PATCH /boards/{bid}/cards/{cid}` - moves the `cid` card information, given the following parameters
     * `lix` (optional) - the destination list index.
     * `lid` (optional, exclusive with `lix`) - the destination list identifier.
-    * `cix` - the new index for the card.
+    * `cix` - the new index for the card in the destination list.
 
 * `GET /stats/boards/mostcards` - returns a list of boards, descending sorted by the number of contained cards.
 
