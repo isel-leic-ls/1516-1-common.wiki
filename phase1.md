@@ -1,6 +1,6 @@
 ## Goals ##
 
-The Software Laboratory project is comprised by the analysis, design and implementation of an information system for task management, inspired by the [Trello](www.trello.com) application. 
+The Software Laboratory project is comprised by the analysis, design and implementation of an information system for task management, inspired by the [Trello](http://www.trello.com) application. 
 Its development is divided into 4 phases, with incremental requirements published before the beginning of each phase.
 
 ## Domain
