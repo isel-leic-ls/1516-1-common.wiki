@@ -33,7 +33,7 @@ Each command is defined using the following generic structure
 where
 
 * the `method` defines the type of action to perform (e.g. `GET` or `POST`).
-* the `path` defines the resource on which the command is executed (e.g. `cards` or `cards/123`).
+* the `path` defines the resource on which the command is executed (e.g. `/boards` or `/boards/123`).
 * the `parameters` is a sequence of `name=value` pairs, separated by `&` (e.g. `name=LS&description=software+laboratory`).
 
 ## Phase 1 requirements
@@ -86,7 +86,7 @@ Additional requirements:
     * E.g. a list with 2 cards cannot have a card moved to index 3.
     * E.g. if the first card of a list is removed, then all the remaining cards are moved back one position. 
 
-* If a card is moved into index `i` and that index is already occupied, then all cards in indexes greater or equal than `i` are moved forwards one position to make space for the new card.
+* If a card is moved into index `i` and that index is already occupied, then other cards have to be moved to make "space" for the moved card.
 
 ## Non-functional requirements
 
