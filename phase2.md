@@ -65,7 +65,7 @@ The application should support the following additional commands
 
 * `GET /tags` - returns the list of tags.
 
-* `GET /tags/{tid} - returns the details for the `tid` tags, namely all the cards associated with this tag.
+* `GET /tags/{tid}` - returns the details for the `tid` tag, namely all the cards associated with this tag.
 
 * `POST /board/{bid}/cards/{cid}/tags` - associates a tag to the `cid` card on the `bid` board, given
     * `tid` - the tag unique identifier.
