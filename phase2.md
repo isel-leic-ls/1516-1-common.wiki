@@ -82,4 +82,4 @@ All the commands that present detailed information about a card should also pres
 
 ## Delivery date ##
 
-The phase 2 must be delivered until November 21 (end of week 8), via the creation of a 0.2.0 tag on the GitHub repository.
+The phase 2 must be delivered until November 14 (end of week 8), via the creation of a 0.2.0 tag on the GitHub repository.
