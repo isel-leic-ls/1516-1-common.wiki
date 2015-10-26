@@ -72,7 +72,7 @@ The application should support the following additional commands
 
 * `DELETE /board/{bid}/cards/{cid}/tags/{tid}` - removes the association between the `tid` tag and the `cid` card belonging to the `bid` board.
 
-All the commands that present detailed information about a card should also present the associated cards, namely the ones described in phase 1.
+All the commands that present detailed information about a card should also present the associated tags, namely the ones described in phase 1.
 
 ### Additional commands ###
 
