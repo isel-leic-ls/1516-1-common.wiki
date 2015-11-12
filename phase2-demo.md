@@ -11,19 +11,20 @@
 11. Create a `doing` list in the second position (between `todo` and `done`).
 12. List all lists in the board.
 13. Create two cards in the first list, named `c1` and `c2`.
-14. Create one card in the last list, named  `c3`.
-15. List all cards, for each one of the following formats: 
+14. Change the relative order of `c1` and `c2` in the first list, and show the first list.
+15. Create one card in the last list, named  `c3`.
+16. List all cards, for each one of the following formats: 
 	* `text/plain` - output directly to the console.
 	* `text/html` - output to a file and viewed with a browser.
 	* `application/json` - output to a file.
-16. Try to get information about a card that doesn't exists, using the `text/html` format and a file output.
-17. Create tags named `feature` and `urgent`.
-18. Associate the `feature` tag to the `c1` and `c2` cards.
-19. Associate the `urgent` tag to the `c1` and `c2` cards.
-20. Show the detailed information about the `c1` card, using `application/json`.
-21. Move the `c1` card to the last list (`done` list).
-22. Try to move the `c1` card to an inexistent list id.
-22. List all cards in last list in `text/html` to a file.
-23. Remove the association between the `c1` card and the `urgent` tag.
-24. Show the detailed information about the fist card in `application/json`.
-25. Exit the application.
+17. Try to get information about a card that doesn't exist, using the `text/html` format and a file output.
+18. Create tags named `feature` and `urgent`.
+19. Associate the `feature` tag to the `c1` and `c2` cards.
+20. Associate the `urgent` tag to the `c1` and `c2` cards.
+21. Show the detailed information about the `c1` card, using `application/json`.
+22. Move the `c1` card to the last list (`done` list).
+23. Try to move the `c1` card to an inexistent list id.
+24. List all cards in last list in `text/html` to a file.
+25. Remove the association between the `c1` card and the `urgent` tag.
+26. Show the detailed information about the `c1` card in `application/json`.
+27. Exit the application.
