@@ -23,7 +23,7 @@ The console application must also implement the additional `LISTEN /`, which sta
 The responses for any successful request must fulfill the following requirements:
 
 * When the response contains a list, then each item must include a link to the item detail.
-For instance, the HTML document returned on a successful `GET` to `/students` must include links to each student, pointing to `/students/{num}`.
+For instance, the HTML document returned on a successful `GET` to `/tags` must include links to each tags, pointing to `/tags/{tid}`.
 
 * The responses must also contain the links required to ensure the navigability between all the resources, as defined in the following graph.
 For instance, the document returned on a successful `GET` to `/boards/{bid}` must contain a link to `/boards`.
