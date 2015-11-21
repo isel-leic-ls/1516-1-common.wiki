@@ -6,6 +6,8 @@
 
 [Apontamentos sobre o Git](apontamentos-sobre-o-git)
 
+[Turnos para a avaliação](turnos)
+
 # Enunciados #
 
 [Phase 0](phase0)
