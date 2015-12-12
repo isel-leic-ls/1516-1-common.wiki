@@ -19,9 +19,7 @@ For that, the representations for the following resources should be augmented wi
 * `/boards`
 * `/tags`
 * `/boards/{bid}/lists`
-* `/boards/{bid}/cards`
-* `/boards/{bid}/cards`
-* `/boards/{bid}/cards/{cid}`
+*.....
 
 Each one of these forms must, when submitted, send a POST request to the associated resource. 
 For instance:
