@@ -23,7 +23,7 @@ For that, the representations for the following resources should be augmented wi
 
 Each one of these forms must, when submitted, send a POST request to the associated resource. 
 For instance:
-* The representation returned on a `GET /boards` request should contain a form with the fields `name` and `descriptions`.
+* The representation returned on a `GET /boards` request should contain a form with the fields `name` and `description`.
 * This form, when submitted, must send a `POST` request to `/boards` containing these two fields in the body.
 * If the `POST` request is successful, i.e. a new board was created, its response should be a `303 See Other` with the Location header pointing to the created resource (e.g. `/boards/{bid}`).
 
