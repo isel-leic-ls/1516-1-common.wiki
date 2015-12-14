@@ -15,7 +15,7 @@
 
 1. Follow the [Using a hosted SQL Server](https://github.com/isel-leic-ls/1516-1-common/wiki/Using-a-hosted-SQL-Server) instructions, to setup an SQL Server in AppHarbor (another example of a PaaS provider). When you can successfully establish a connection to the SQL Server instance, using SQL Management Studio, return to the Heroku setup.
 
-1. Change source file [FirstHttpServer.java](https://github.com/isel-leic-ls/1516-1-common/blob/master/src/main/java/pt/isel/ls/apps/http/FirstHttpServer.java) to use [StudentsServlet](https://github.com/isel-leic-ls/1516-1-common/blob/master/src/main/java/pt/isel/ls/apps/http/StudentsServlet.java).
+1. Change source file [FirstHttpServer.java](https://github.com/isel-leic-ls/1516-1-common/blob/master/src/main/java/pt/isel/ls/apps/http/HerokuFirstHttpServer.java) to use [StudentsServlet](https://github.com/isel-leic-ls/1516-1-common/blob/master/src/main/java/pt/isel/ls/apps/http/StudentsServlet.java).
 
 1. `StudentServlet` uses three environment variable. Configure them at the provider, using the `heroku config:set` command. Use the values of `Hostname`, `Username` and `Password`, of the SQL Server instance, to define variables named `dbserver`, `dbuser` and `dbpassword`.
 
