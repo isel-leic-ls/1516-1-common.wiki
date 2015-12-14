@@ -3,6 +3,7 @@
 ## Introduction
 
 This document describes the requirements for the fourth and final phase of the Software Laboratory project.
+See [TimeServlet.java](https://github.com/isel-leic-ls/1516-1-common/blob/master/src/main/java/pt/isel/ls/apps/http/TimeServlet.java) for an example.
 
 ## Requirements
 
