@@ -3,7 +3,6 @@
 ## Introduction
 
 This document describes the requirements for the fourth and final phase of the Software Laboratory project.
-See [TimeServlet.java](https://github.com/isel-leic-ls/1516-1-common/blob/master/src/main/java/pt/isel/ls/apps/http/TimeServlet.java) for an example.
 
 ## Requirements
 
@@ -11,6 +10,7 @@ See [TimeServlet.java](https://github.com/isel-leic-ls/1516-1-common/blob/master
 
 Add logging of any relevant event information into the developed application.
 Use the [Simple Logging Facade for Java (SLF4J)](http://www.slf4j.org/manual.html), configured with the binding for the [Simple](http://www.slf4j.org/apidocs/org/slf4j/impl/SimpleLogger.html) implementation.
+See [TimeServlet.java](https://github.com/isel-leic-ls/1516-1-common/blob/master/src/main/java/pt/isel/ls/apps/http/TimeServlet.java) for an example.
 
 ### Resource creation via the HTTP interface
 
