@@ -10,7 +10,7 @@
 
 ## 22/1/2016 (6ª-feira) ##
 
-* 18:30-20:00 - disponível, colocar número de grupo.
+* 18:30-20:00 - G01.
 * 20:00-21:30 - disponível, colocar número de grupo.
 * 21:30-23:00 - disponível, colocar número de grupo.
 
