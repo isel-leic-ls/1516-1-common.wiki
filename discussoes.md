@@ -5,7 +5,7 @@
 * 9:30-11:00 - disponível, colocar número de grupo.
 * 11:00-12:30 - disponível, colocar número de grupo. 
 * 14:00-15:30 - disponível, colocar número de grupo.
-* 15:30-17:00 - disponível, colocar número de grupo.
+* 15:30-17:00 - G4.
 * 17:00-18:30 - G11.
 
 ## 22/1/2016 (6ª-feira) ##
