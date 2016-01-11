@@ -17,7 +17,7 @@
 ## 25/1/2016 (2ª-feira) ##
 
 * 15:30-17:00 - G05.
-* 17:00-18:30 - disponível, colocar número de grupo.
+* 17:00-18:30 - G06
 * 18:30-20:00 - G7.
 * 20:00-21:30 - G03
 * 21:30-23:00 - disponível, colocar número de grupo.
