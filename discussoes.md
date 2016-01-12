@@ -3,7 +3,7 @@
 ## 18/1/2016 (2ª-feira) ##
 
 * 9:30-11:00 - disponível, colocar número de grupo.
-* 11:00-12:30 - disponível, colocar número de grupo. 
+* 11:00-12:30 - G12 
 * 14:00-15:30 - G8
 * 15:30-17:00 - G4.
 * 17:00-18:30 - G11.
